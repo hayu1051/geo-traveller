@@ -533,6 +533,13 @@ export const CITIES: City[] = [
     cur: 'シリング（KES）',
     trivia: '赤道のすぐ南。街の隣に野生動物の国立公園があります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Uhuru_Park_Nairobi_03.jpg/960px-Uhuru_Park_Nairobi_03.jpg',
+      author: 'Francis Akuka for the Wikimedia Foundation',
+      license: 'CC0',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Uhuru_Park_Nairobi_03.jpg',
+    },
   },
   {
     id: 'cairo',
@@ -549,6 +556,13 @@ export const CITIES: City[] = [
     lang: 'アラビア語',
     cur: 'エジプトポンド（EGP）',
     trivia: 'すぐ近くにギザのピラミッドがあります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Cairo_skyline%2C_Panoramic_view%2C_Egypt.jpg/960px-Cairo_skyline%2C_Panoramic_view%2C_Egypt.jpg',
+      author: 'Vyacheslav Argenberg',
+      license: 'CC BY 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Panoramic_view,_Egypt.jpg',
+    },
   },
   {
     id: 'capetown',
@@ -566,6 +580,13 @@ export const CITIES: City[] = [
     cur: 'ランド（ZAR）',
     trivia:
       '頂上が平らな「テーブルマウンテン」のふもとに広がる街。海と山にはさまれています。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cape_Town_Bo-Kaap_04.jpg/960px-Cape_Town_Bo-Kaap_04.jpg',
+      author: 'Ad Meskens',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cape_Town_Bo-Kaap_04.jpg',
+    },
   },
   {
     id: 'lagos',
@@ -583,6 +604,13 @@ export const CITIES: City[] = [
     cur: 'ナイラ（NGN）',
     trivia:
       '海に面した、アフリカでもっとも人が多い都市のひとつ。音楽や映画づくりがさかんです。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ikoyi%2C_Lagos%2C_Nigeria.jpg/960px-Ikoyi%2C_Lagos%2C_Nigeria.jpg',
+      author: 'Reginald Bassey',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ikoyi,_Lagos,_Nigeria.jpg',
+    },
   },
 
   // ----- 北アメリカ -----
