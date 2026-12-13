@@ -52,6 +52,13 @@ export const CITIES: City[] = [
     trivia:
       '街の真ん中をハンガン（漢江）という大きな川が流れています。日本との時差はなく、時計をそのまま使えます。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/North_View_of_Seoul_from_Namsan_Park%2C_Korea.jpg/960px-North_View_of_Seoul_from_Namsan_Park%2C_Korea.jpg',
+      author: 'Ken Eckert',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:North_View_of_Seoul_from_Namsan_Park,_Korea.jpg',
+    },
   },
   {
     id: 'taipei',
@@ -69,6 +76,13 @@ export const CITIES: City[] = [
     cur: '新台湾ドル（TWD）',
     trivia:
       '高さ500mをこえる塔が立つ街。夜になると、道ばたに屋台がならぶ「夜市」がにぎわいます。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taipei_Skyline_2021.jpg/960px-Taipei_Skyline_2021.jpg',
+      author: '毛貓大少爺',
+      license: 'CC BY-SA 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2021.jpg',
+    },
   },
   {
     id: 'manila',
@@ -86,6 +100,13 @@ export const CITIES: City[] = [
     cur: 'ペソ（PHP）',
     trivia:
       'スペインが治めていたころの城壁が今も残る港町。大きな湾に面していて、夕日がきれいなことで知られます。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Manila_as_seen_from_Intramuros.jpg/960px-Manila_as_seen_from_Intramuros.jpg',
+      author: 'Andrew Moore',
+      license: 'CC BY-SA 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Manila_as_seen_from_Intramuros.jpg',
+    },
   },
   {
     id: 'beijing',
@@ -103,6 +124,13 @@ export const CITIES: City[] = [
     cur: '元（CNY）',
     trivia:
       '昔の皇帝が住んでいた「紫禁城」がある街。北がわの山には万里の長城が通っています。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg/960px-Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg',
+      author: 'N509FZ',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg',
+    },
   },
   {
     id: 'hongkong',
@@ -120,6 +148,13 @@ export const CITIES: City[] = [
     lang: '広東語・英語',
     cur: '香港ドル（HKD）',
     trivia: '狭い土地に高いビルがぎっしり建つ、人口密度がとても高い都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg',
+      author: 'WiNG',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg',
+    },
   },
   {
     id: 'jakarta',
@@ -137,6 +172,13 @@ export const CITIES: City[] = [
     cur: 'ルピア（IDR）',
     trivia:
       'ジャワ島にある大都市。地面が少しずつ沈んでいるため、首都をボルネオ島へうつす計画が進んでいます。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Jakarta_Panorama.jpg/960px-Jakarta_Panorama.jpg',
+      author: 'Gunawan Kartapranata',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Jakarta_Panorama.jpg',
+    },
   },
   {
     id: 'singapore',
@@ -153,6 +195,13 @@ export const CITIES: City[] = [
     lang: '英語・中国語ほか',
     cur: 'シンガポールドル（SGD）',
     trivia: '赤道のほぼ真上にある島国。国全体が一つの都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Skyline%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_20.jpg/960px-Skyline%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_20.jpg',
+      author: 'Diego Delso',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Skyline,_Marina_Bay,_Singapur,_2023-08-17,_DD_20.jpg',
+    },
   },
   {
     id: 'kualalumpur',
@@ -169,6 +218,13 @@ export const CITIES: City[] = [
     lang: 'マレー語',
     cur: 'リンギット（MYR）',
     trivia: '高さ450mのペトロナスツインタワーがある都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kuala_Lumpur_Malaysia_Skyline-03.jpg/960px-Kuala_Lumpur_Malaysia_Skyline-03.jpg',
+      author: 'CEphoto, Uwe Aranas',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Skyline-03.jpg',
+    },
   },
   {
     id: 'bangkok',
@@ -186,6 +242,13 @@ export const CITIES: City[] = [
     cur: 'バーツ（THB）',
     trivia:
       '川と運河が街じゅうに通っていて、船が大切な乗り物です。金色にかがやくお寺がたくさんあります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew%2C_Temple_of_Emerald_Buddha%2C_Bangkok%2C_Thailand.jpg/960px-thumbnail.jpg',
+      author: 'Basile Morin',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg',
+    },
   },
   {
     id: 'delhi',
@@ -203,6 +266,13 @@ export const CITIES: City[] = [
     cur: 'ルピー（INR）',
     trivia:
       '古い城壁の街と、イギリスが計画して新しく作った街が、となりあわせに広がる首都です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Delhi%2C_India%2C_Rajpath_and_India_Gate.jpg/960px-Delhi%2C_India%2C_Rajpath_and_India_Gate.jpg',
+      author: 'Vyacheslav Argenberg',
+      license: 'CC BY 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Delhi,_India,_Rajpath_and_India_Gate.jpg',
+    },
   },
   {
     id: 'male',
@@ -220,6 +290,13 @@ export const CITIES: City[] = [
     cur: 'ルフィヤ（MVR）',
     trivia:
       '小さな島いっぱいに建物がならぶ首都。土地が足りないので、となりに人工の島を作って街を広げました。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mal%C3%A9_Maldives_%281%29.jpg/960px-Mal%C3%A9_Maldives_%281%29.jpg',
+      author: 'Gzzz',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Mal%C3%A9_Maldives_(1).jpg',
+    },
   },
   {
     id: 'dubai',
@@ -236,6 +313,13 @@ export const CITIES: City[] = [
     lang: 'アラビア語',
     cur: 'ディルハム（AED）',
     trivia: '世界一高いビル、ブルジュ・ハリファがある砂漠の都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg/960px-Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg',
+      author: 'Tim Reckmann from Hamm, Deutschland',
+      license: 'CC BY 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/2.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg',
+    },
   },
 
   // ----- ヨーロッパ -----
@@ -255,6 +339,13 @@ export const CITIES: City[] = [
     cur: 'ルーブル（RUB）',
     trivia:
       '赤の広場とクレムリンがある街。地下鉄の駅が宮殿のようにかざられていることで有名です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Red_Square_in_Moscow_%28general_view_in_2025%29.jpg/960px-Red_Square_in_Moscow_%28general_view_in_2025%29.jpg',
+      author: 'Юрий Д.К.',
+      license: 'CC BY 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Red_Square_in_Moscow_(general_view_in_2025).jpg',
+    },
   },
   {
     id: 'istanbul',
@@ -271,6 +362,13 @@ export const CITIES: City[] = [
     lang: 'トルコ語',
     cur: 'リラ（TRY）',
     trivia: 'アジアとヨーロッパの両方にまたがる、珍しい都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/960px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg',
+      author: 'Moonik',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul,_Turkey_002.jpg',
+    },
   },
   {
     id: 'berlin',
@@ -287,6 +385,13 @@ export const CITIES: City[] = [
     lang: 'ドイツ語',
     cur: 'ユーロ（EUR）',
     trivia: '昔東西に分かれていた街。壁の跡が今も残っています。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Mitte_June_2023_01.jpg/960px-Berlin_Mitte_June_2023_01.jpg',
+      author: 'ArildV',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Berlin_Mitte_June_2023_01.jpg',
+    },
   },
   {
     id: 'rome',
@@ -305,6 +410,13 @@ export const CITIES: City[] = [
     cur: 'ユーロ（EUR）',
     trivia: '街の中に、別の国「バチカン市国」があります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Colosseum_of_Rome_and_Roman_forum.jpg/960px-Colosseum_of_Rome_and_Roman_forum.jpg',
+      author: 'Wilfredo Rodríguez (Wilfredor)',
+      license: 'CC0',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg',
+    },
   },
   {
     id: 'paris',
@@ -322,6 +434,13 @@ export const CITIES: City[] = [
     cur: 'ユーロ（EUR）',
     trivia: 'エッフェル塔がある都市。夏は夜10時ごろまで明るいこともあります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bir-Hakeim_Bridge_and_Eiffel_Tower%2C_Paris.jpg/960px-Bir-Hakeim_Bridge_and_Eiffel_Tower%2C_Paris.jpg',
+      author: 'Ibex73',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bir-Hakeim_Bridge_and_Eiffel_Tower,_Paris.jpg',
+    },
   },
   {
     id: 'london',
@@ -340,6 +459,13 @@ export const CITIES: City[] = [
     trivia:
       '経度0度の線（本初子午線）が通る街。世界の時刻はここを基準に決められています。',
     // ロンドンのライブ配信は権利者が埋め込みを許可していないため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Tower_Bridge_from_London_City_Hall_2015.jpg/960px-Tower_Bridge_from_London_City_Hall_2015.jpg',
+      author: 'Colin',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_London_City_Hall_2015.jpg',
+    },
   },
   {
     // 原案に無いため新規作成。実経度と標準時経線のずれを見せるための都市
@@ -358,6 +484,13 @@ export const CITIES: City[] = [
     cur: 'ユーロ（EUR）',
     trivia:
       '国のほぼ真ん中にあり、道路の長さをはかる起点になっている首都。ロンドンより西にあるのに時計は1時間進んでいるので、日の入りがとても遅くなります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Palacio_de_Comunicaciones_-_47.jpg/960px-Palacio_de_Comunicaciones_-_47.jpg',
+      author: 'Carlos Delgado',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones_-_47.jpg',
+    },
   },
   {
     id: 'reykjavik',
@@ -374,6 +507,13 @@ export const CITIES: City[] = [
     lang: 'アイスランド語',
     cur: 'クローナ（ISK）',
     trivia: '北極に近いので、夏は夜になっても空が明るいままです。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1229_5733.jpg/960px-View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1229_5733.jpg',
+      author: 'Jakub Hałun',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja,_20230507_1229_5733.jpg',
+    },
   },
 
   // ----- アフリカ -----
@@ -393,6 +533,13 @@ export const CITIES: City[] = [
     cur: 'シリング（KES）',
     trivia: '赤道のすぐ南。街の隣に野生動物の国立公園があります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Uhuru_Park_Nairobi_03.jpg/960px-Uhuru_Park_Nairobi_03.jpg',
+      author: 'Francis Akuka for the Wikimedia Foundation',
+      license: 'CC0',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Uhuru_Park_Nairobi_03.jpg',
+    },
   },
   {
     id: 'cairo',
@@ -409,6 +556,13 @@ export const CITIES: City[] = [
     lang: 'アラビア語',
     cur: 'エジプトポンド（EGP）',
     trivia: 'すぐ近くにギザのピラミッドがあります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Cairo_skyline%2C_Panoramic_view%2C_Egypt.jpg/960px-Cairo_skyline%2C_Panoramic_view%2C_Egypt.jpg',
+      author: 'Vyacheslav Argenberg',
+      license: 'CC BY 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cairo_skyline,_Panoramic_view,_Egypt.jpg',
+    },
   },
   {
     id: 'capetown',
@@ -426,6 +580,13 @@ export const CITIES: City[] = [
     cur: 'ランド（ZAR）',
     trivia:
       '頂上が平らな「テーブルマウンテン」のふもとに広がる街。海と山にはさまれています。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cape_Town_Bo-Kaap_04.jpg/960px-Cape_Town_Bo-Kaap_04.jpg',
+      author: 'Ad Meskens',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Cape_Town_Bo-Kaap_04.jpg',
+    },
   },
   {
     id: 'lagos',
@@ -443,6 +604,13 @@ export const CITIES: City[] = [
     cur: 'ナイラ（NGN）',
     trivia:
       '海に面した、アフリカでもっとも人が多い都市のひとつ。音楽や映画づくりがさかんです。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ikoyi%2C_Lagos%2C_Nigeria.jpg/960px-Ikoyi%2C_Lagos%2C_Nigeria.jpg',
+      author: 'Reginald Bassey',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Ikoyi,_Lagos,_Nigeria.jpg',
+    },
   },
 
   // ----- 北アメリカ -----
@@ -481,6 +649,13 @@ export const CITIES: City[] = [
     cur: 'ペソ（MXN）',
     trivia:
       '高さ2200mの高地にある大都市。富士山の五合目とほぼ同じ高さに、街がまるごとあります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Angel_de_la_independencia170409.jpg/960px-Angel_de_la_independencia170409.jpg',
+      author: 'Carlos Valenzuela',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Angel_de_la_independencia170409.jpg',
+    },
   },
   {
     id: 'losangeles',
@@ -498,6 +673,13 @@ export const CITIES: City[] = [
     cur: 'ドル（USD）',
     trivia:
       '映画づくりの中心地ハリウッドがある街。一年をとおして晴れの日が多く、雨の少ないところです。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Skyline_of_Los_Angeles%2C_Downtown_Los_Angeles%2C_California_13.jpg/960px-Skyline_of_Los_Angeles%2C_Downtown_Los_Angeles%2C_California_13.jpg',
+      author: 'Levi Clancy',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Skyline_of_Los_Angeles,_Downtown_Los_Angeles,_California_13.jpg',
+    },
   },
 
   // ----- 南アメリカ -----
@@ -541,6 +723,13 @@ export const CITIES: City[] = [
      */
     trivia:
       '砂漠の中にある、海沿いの首都。ほとんど雨がふらないのに、冬のあいだは毎日くもり空になります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Palacio_municipa_Plaza_Mayor%2C_Lima_P%C3%A9rou_en_2011.jpg/960px-Palacio_municipa_Plaza_Mayor%2C_Lima_P%C3%A9rou_en_2011.jpg',
+      author: 'Pierre André Leclercq',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Palacio_municipa_Plaza_Mayor,_Lima_P%C3%A9rou_en_2011.jpg',
+    },
   },
 
   // ----- オセアニア -----
@@ -560,6 +749,13 @@ export const CITIES: City[] = [
     cur: 'フィジードル（FJD）',
     trivia:
       '一年じゅう雨が多く、まわりを深い緑につつまれた街。日付変更線のすぐ西にあります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gouvernment_Building_Suva_MatthiasSuessen-8442.jpg/960px-Gouvernment_Building_Suva_MatthiasSuessen-8442.jpg',
+      author: 'Matthias Süßen',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gouvernment_Building_Suva_MatthiasSuessen-8442.jpg',
+    },
   },
   {
     id: 'auckland',
@@ -577,6 +773,13 @@ export const CITIES: City[] = [
     cur: 'NZドル（NZD）',
     trivia:
       '街のあちこちに火山の丘があり、港にたくさんのヨットがうかぶ「帆の街」です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Auckland_skyline_from_harbor_bridge%2C_20_September_2019.jpg/960px-Auckland_skyline_from_harbor_bridge%2C_20_September_2019.jpg',
+      author: 'Jack189417',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Auckland_skyline_from_harbor_bridge,_20_September_2019.jpg',
+    },
   },
   {
     id: 'sydney',
@@ -614,6 +817,13 @@ export const CITIES: City[] = [
     cur: 'ドル（USD）',
     trivia:
       '太平洋にうかぶ島にある街。ワイキキの浜と、遠くに見える火山の丘がよく知られています。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Waikiki_Beach_%282024%29-L1004709.jpg/960px-Waikiki_Beach_%282024%29-L1004709.jpg',
+      author: 'Frank Schulenburg',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Waikiki_Beach_(2024)-L1004709.jpg',
+    },
   },
 ]
 

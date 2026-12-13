@@ -183,6 +183,77 @@ describe('CITIES', () => {
     })
   })
 
+  describe('写真', () => {
+    const withPhoto = CITIES.flatMap((city) =>
+      city.photo === undefined ? [] : [{ city, photo: city.photo }],
+    )
+
+    it('ライブ映像が無い都市は写真を持つ', () => {
+      for (const city of CITIES) {
+        if (city.yt === undefined) {
+          expect(city.photo, city.nameJa).toBeDefined()
+        }
+      }
+    })
+
+    it('ライブ映像がある都市は写真を持たない', () => {
+      // 映像がある都市の表示は変えない（Issue #44）
+      for (const city of CITIES) {
+        if (city.yt !== undefined) {
+          expect(city.photo, city.nameJa).toBeUndefined()
+        }
+      }
+    })
+
+    it('作者・ライセンス・出典が空でない', () => {
+      // CC BY / CC BY-SA は、作者とライセンスの表示が利用の条件
+      for (const { city, photo } of withPhoto) {
+        expect(photo.author.trim(), `${city.nameJa} の作者`).not.toBe('')
+        expect(photo.license.trim(), `${city.nameJa} のライセンス`).not.toBe('')
+      }
+    })
+
+    it('URL は https で、出どころは Wikimedia Commons', () => {
+      for (const { city, photo } of withPhoto) {
+        // 縮小画像の配信元。Commons の API は thumb. を返し、従来は upload. だった
+        expect(photo.src, `${city.nameJa} の画像`).toMatch(
+          /^https:\/\/(thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//,
+        )
+        expect(photo.sourceUrl, `${city.nameJa} の出典`).toMatch(
+          /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/,
+        )
+        expect(photo.licenseUrl, `${city.nameJa} のライセンス本文`).toMatch(/^https:\/\//)
+      }
+    })
+
+    it('画像の幅は標準の 960px', () => {
+      // Wikimedia は決まった幅以外の縮小画像を断ることがある。
+      // ファイル名が長いと 960px-thumbnail.jpg の形になるので、名前は問わない
+      for (const { city, photo } of withPhoto) {
+        expect(photo.src, city.nameJa).toMatch(/\/960px-[^/]+$/)
+      }
+    })
+
+    it('画像の URL に計測用のパラメータを残さない', () => {
+      for (const { city, photo } of withPhoto) {
+        expect(photo.src, city.nameJa).not.toContain('?')
+      }
+    })
+
+    it('使ってよいライセンスだけ', () => {
+      // NC（非営利のみ）と ND（改変禁止）は、あとで使い道を狭めるので入れない
+      const ALLOWED = /^(CC0|Public domain|CC BY \d\.\d|CC BY-SA \d\.\d)$/
+      for (const { city, photo } of withPhoto) {
+        expect(photo.license, city.nameJa).toMatch(ALLOWED)
+      }
+    })
+
+    it('同じ写真を複数の都市に使い回さない', () => {
+      const sources = withPhoto.map(({ photo }) => photo.sourceUrl)
+      expect(new Set(sources).size).toBe(sources.length)
+    })
+  })
+
   describe('大陸', () => {
     it('どの大陸にも 2 件以上ある', () => {
       // 大陸フィルタを押したときに 1 件しか出ないと、絞り込みの意味が伝わらない
