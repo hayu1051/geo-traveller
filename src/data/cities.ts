@@ -723,6 +723,13 @@ export const CITIES: City[] = [
      */
     trivia:
       '砂漠の中にある、海沿いの首都。ほとんど雨がふらないのに、冬のあいだは毎日くもり空になります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Palacio_municipa_Plaza_Mayor%2C_Lima_P%C3%A9rou_en_2011.jpg/960px-Palacio_municipa_Plaza_Mayor%2C_Lima_P%C3%A9rou_en_2011.jpg',
+      author: 'Pierre André Leclercq',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Palacio_municipa_Plaza_Mayor,_Lima_P%C3%A9rou_en_2011.jpg',
+    },
   },
 
   // ----- オセアニア -----
