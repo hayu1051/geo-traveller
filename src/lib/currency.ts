@@ -1,4 +1,4 @@
-import { JPY_PER_UNIT } from '../data/currency.ts'
+import { JPY_PER_UNIT, RATES_AS_OF } from '../data/currency.ts'
 import type { CurrencyCode } from '../data/types.ts'
 
 /*
@@ -56,3 +56,14 @@ export function formatRateText(cur: string, code: CurrencyCode): string | null {
   const { units, yen } = yenRate(code)
   return `${String(units)} ${currencyName(cur)} ≒ ${formatYen(yen)} 円`
 }
+
+/** 日本の都市に出す文。日本円は日本円に換算しない */
+export const HOME_CURRENCY_TEXT = '日本のお金です'
+
+/** 画面に出す換算の文。日本円のときだけ HOME_CURRENCY_TEXT */
+export function describeRate(cur: string, code: CurrencyCode): string {
+  return formatRateText(cur, code) ?? HOME_CURRENCY_TEXT
+}
+
+/** 「およそ」と、いつのレートかを伝える注記。為替は動くことも一緒に伝える */
+export const RATE_NOTE = `およそのレート（${String(RATES_AS_OF.year)} 年 ${String(RATES_AS_OF.month)} 月ごろ）`
