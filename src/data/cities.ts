@@ -649,6 +649,13 @@ export const CITIES: City[] = [
     cur: 'ペソ（MXN）',
     trivia:
       '高さ2200mの高地にある大都市。富士山の五合目とほぼ同じ高さに、街がまるごとあります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Angel_de_la_independencia170409.jpg/960px-Angel_de_la_independencia170409.jpg',
+      author: 'Carlos Valenzuela',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Angel_de_la_independencia170409.jpg',
+    },
   },
   {
     id: 'losangeles',
@@ -666,6 +673,13 @@ export const CITIES: City[] = [
     cur: 'ドル（USD）',
     trivia:
       '映画づくりの中心地ハリウッドがある街。一年をとおして晴れの日が多く、雨の少ないところです。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Skyline_of_Los_Angeles%2C_Downtown_Los_Angeles%2C_California_13.jpg/960px-Skyline_of_Los_Angeles%2C_Downtown_Los_Angeles%2C_California_13.jpg',
+      author: 'Levi Clancy',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Skyline_of_Los_Angeles,_Downtown_Los_Angeles,_California_13.jpg',
+    },
   },
 
   // ----- 南アメリカ -----
