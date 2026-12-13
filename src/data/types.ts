@@ -29,6 +29,38 @@ export type CityPhoto = {
   sourceUrl: string
 }
 
+/** アプリが扱う通貨コード。都市を足して新しい通貨が要るときは、ここと換算レート表に足す */
+export type CurrencyCode =
+  | 'JPY'
+  | 'KRW'
+  | 'TWD'
+  | 'PHP'
+  | 'CNY'
+  | 'HKD'
+  | 'IDR'
+  | 'SGD'
+  | 'MYR'
+  | 'THB'
+  | 'INR'
+  | 'MVR'
+  | 'AED'
+  | 'RUB'
+  | 'TRY'
+  | 'EUR'
+  | 'GBP'
+  | 'ISK'
+  | 'KES'
+  | 'EGP'
+  | 'ZAR'
+  | 'NGN'
+  | 'USD'
+  | 'MXN'
+  | 'BRL'
+  | 'PEN'
+  | 'FJD'
+  | 'NZD'
+  | 'AUD'
+
 /*
  * フィールド名はデザイン原案（Geo Traveller.dc.html）の CITIES に合わせている。
  * lng / pop / cont のような短い名前は読みやすさでは不利だが、原案からロジックを
@@ -60,6 +92,8 @@ export type City = {
   cont: Continent
   lang: string
   cur: string
+  /** 通貨コード（ISO 4217）。換算レート表のキー。表示用の cur から切り出さず、別に持つ */
+  curCode: CurrencyCode
   /** 豆知識。探索モードで表示する */
   trivia: string
   /** ライブ映像の YouTube ID。無い都市ではキーごと省略する */

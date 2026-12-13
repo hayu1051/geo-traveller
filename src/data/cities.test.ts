@@ -115,6 +115,13 @@ describe('CITIES', () => {
       }
     })
 
+    it('curCode は表示用の cur に書いた通貨コードと一致する', () => {
+      // 片方だけ直して食い違うのを防ぐ。cur を機械で読む代わりに、別に持った値を突き合わせる
+      for (const city of CITIES) {
+        expect(city.cur, city.nameJa).toContain(`（${city.curCode}）`)
+      }
+    })
+
     it('豆知識は丁寧体で終わる', () => {
       // 原案は一部が「〜だよ」だった。同じ一覧の中で文体が混ざらないようにする
       for (const city of CITIES) {

@@ -29,6 +29,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: '日本語',
     cur: '円（JPY）',
+    curCode: 'JPY',
     trivia:
       '電車に乗る人の数が世界でいちばん多い都市です。新宿駅は「世界一いそがしい駅」としてギネス世界記録にのっています。',
     yt: 'dfVK7ld38Ys',
@@ -49,6 +50,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: '韓国語',
     cur: 'ウォン（KRW）',
+    curCode: 'KRW',
     trivia:
       '街の真ん中をハンガン（漢江）という大きな川が流れています。日本との時差はなく、時計をそのまま使えます。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
@@ -74,6 +76,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: '中国語',
     cur: '新台湾ドル（TWD）',
+    curCode: 'TWD',
     trivia:
       '高さ500mをこえる塔が立つ街。夜になると、道ばたに屋台がならぶ「夜市」がにぎわいます。',
     photo: {
@@ -98,6 +101,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: 'フィリピノ語・英語',
     cur: 'ペソ（PHP）',
+    curCode: 'PHP',
     trivia:
       'スペインが治めていたころの城壁が今も残る港町。大きな湾に面していて、夕日がきれいなことで知られます。',
     photo: {
@@ -122,6 +126,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: '中国語',
     cur: '元（CNY）',
+    curCode: 'CNY',
     trivia:
       '昔の皇帝が住んでいた「紫禁城」がある街。北がわの山には万里の長城が通っています。',
     photo: {
@@ -147,6 +152,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: '広東語・英語',
     cur: '香港ドル（HKD）',
+    curCode: 'HKD',
     trivia: '狭い土地に高いビルがぎっしり建つ、人口密度がとても高い都市です。',
     photo: {
       src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg',
@@ -170,6 +176,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: 'インドネシア語',
     cur: 'ルピア（IDR）',
+    curCode: 'IDR',
     trivia:
       'ジャワ島にある大都市。地面が少しずつ沈んでいるため、首都をボルネオ島へうつす計画が進んでいます。',
     photo: {
@@ -194,6 +201,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: '英語・中国語ほか',
     cur: 'シンガポールドル（SGD）',
+    curCode: 'SGD',
     trivia: '赤道のほぼ真上にある島国。国全体が一つの都市です。',
     photo: {
       src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Skyline%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_20.jpg/960px-Skyline%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_20.jpg',
@@ -217,6 +225,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: 'マレー語',
     cur: 'リンギット（MYR）',
+    curCode: 'MYR',
     trivia: '高さ450mのペトロナスツインタワーがある都市です。',
     photo: {
       src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kuala_Lumpur_Malaysia_Skyline-03.jpg/960px-Kuala_Lumpur_Malaysia_Skyline-03.jpg',
@@ -240,6 +249,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: 'タイ語',
     cur: 'バーツ（THB）',
+    curCode: 'THB',
     trivia:
       '川と運河が街じゅうに通っていて、船が大切な乗り物です。金色にかがやくお寺がたくさんあります。',
     photo: {
@@ -264,6 +274,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: 'ヒンディー語・英語',
     cur: 'ルピー（INR）',
+    curCode: 'INR',
     trivia:
       '古い城壁の街と、イギリスが計画して新しく作った街が、となりあわせに広がる首都です。',
     photo: {
@@ -288,6 +299,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: 'ディベヒ語',
     cur: 'ルフィヤ（MVR）',
+    curCode: 'MVR',
     trivia:
       '小さな島いっぱいに建物がならぶ首都。土地が足りないので、となりに人工の島を作って街を広げました。',
     photo: {
@@ -312,6 +324,7 @@ export const CITIES: City[] = [
     cont: 'アジア',
     lang: 'アラビア語',
     cur: 'ディルハム（AED）',
+    curCode: 'AED',
     trivia: '世界一高いビル、ブルジュ・ハリファがある砂漠の都市です。',
     photo: {
       src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg/960px-Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg',
@@ -337,6 +350,7 @@ export const CITIES: City[] = [
     cont: 'ヨーロッパ',
     lang: 'ロシア語',
     cur: 'ルーブル（RUB）',
+    curCode: 'RUB',
     trivia:
       '赤の広場とクレムリンがある街。地下鉄の駅が宮殿のようにかざられていることで有名です。',
     photo: {
@@ -361,6 +375,7 @@ export const CITIES: City[] = [
     cont: 'ヨーロッパ',
     lang: 'トルコ語',
     cur: 'リラ（TRY）',
+    curCode: 'TRY',
     trivia: 'アジアとヨーロッパの両方にまたがる、珍しい都市です。',
     photo: {
       src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/960px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg',
@@ -384,6 +399,7 @@ export const CITIES: City[] = [
     cont: 'ヨーロッパ',
     lang: 'ドイツ語',
     cur: 'ユーロ（EUR）',
+    curCode: 'EUR',
     trivia: '昔東西に分かれていた街。壁の跡が今も残っています。',
     photo: {
       src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Mitte_June_2023_01.jpg/960px-Berlin_Mitte_June_2023_01.jpg',
@@ -408,6 +424,7 @@ export const CITIES: City[] = [
     cont: 'ヨーロッパ',
     lang: 'イタリア語',
     cur: 'ユーロ（EUR）',
+    curCode: 'EUR',
     trivia: '街の中に、別の国「バチカン市国」があります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
     photo: {
@@ -432,6 +449,7 @@ export const CITIES: City[] = [
     cont: 'ヨーロッパ',
     lang: 'フランス語',
     cur: 'ユーロ（EUR）',
+    curCode: 'EUR',
     trivia: 'エッフェル塔がある都市。夏は夜10時ごろまで明るいこともあります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
     photo: {
@@ -456,6 +474,7 @@ export const CITIES: City[] = [
     cont: 'ヨーロッパ',
     lang: '英語',
     cur: 'ポンド（GBP）',
+    curCode: 'GBP',
     trivia:
       '経度0度の線（本初子午線）が通る街。世界の時刻はここを基準に決められています。',
     // ロンドンのライブ配信は権利者が埋め込みを許可していないため、キーごと省く
@@ -482,6 +501,7 @@ export const CITIES: City[] = [
     cont: 'ヨーロッパ',
     lang: 'スペイン語',
     cur: 'ユーロ（EUR）',
+    curCode: 'EUR',
     trivia:
       '国のほぼ真ん中にあり、道路の長さをはかる起点になっている首都。ロンドンより西にあるのに時計は1時間進んでいるので、日の入りがとても遅くなります。',
     photo: {
@@ -506,6 +526,7 @@ export const CITIES: City[] = [
     cont: 'ヨーロッパ',
     lang: 'アイスランド語',
     cur: 'クローナ（ISK）',
+    curCode: 'ISK',
     trivia: '北極に近いので、夏は夜になっても空が明るいままです。',
     photo: {
       src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1229_5733.jpg/960px-View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1229_5733.jpg',
@@ -531,6 +552,7 @@ export const CITIES: City[] = [
     cont: 'アフリカ',
     lang: 'スワヒリ語・英語',
     cur: 'シリング（KES）',
+    curCode: 'KES',
     trivia: '赤道のすぐ南。街の隣に野生動物の国立公園があります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
     photo: {
@@ -555,6 +577,7 @@ export const CITIES: City[] = [
     cont: 'アフリカ',
     lang: 'アラビア語',
     cur: 'エジプトポンド（EGP）',
+    curCode: 'EGP',
     trivia: 'すぐ近くにギザのピラミッドがあります。',
     photo: {
       src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Cairo_skyline%2C_Panoramic_view%2C_Egypt.jpg/960px-Cairo_skyline%2C_Panoramic_view%2C_Egypt.jpg',
@@ -578,6 +601,7 @@ export const CITIES: City[] = [
     cont: 'アフリカ',
     lang: '英語ほか',
     cur: 'ランド（ZAR）',
+    curCode: 'ZAR',
     trivia:
       '頂上が平らな「テーブルマウンテン」のふもとに広がる街。海と山にはさまれています。',
     photo: {
@@ -602,6 +626,7 @@ export const CITIES: City[] = [
     cont: 'アフリカ',
     lang: '英語',
     cur: 'ナイラ（NGN）',
+    curCode: 'NGN',
     trivia:
       '海に面した、アフリカでもっとも人が多い都市のひとつ。音楽や映画づくりがさかんです。',
     photo: {
@@ -628,6 +653,7 @@ export const CITIES: City[] = [
     cont: '北アメリカ',
     lang: '英語',
     cur: 'ドル（USD）',
+    curCode: 'USD',
     trivia:
       '高いビルが立ちならぶ島の街。港には自由の女神像が立っています。',
     yt: 'z-jYdOIKcTQ',
@@ -647,6 +673,7 @@ export const CITIES: City[] = [
     cont: '北アメリカ',
     lang: 'スペイン語',
     cur: 'ペソ（MXN）',
+    curCode: 'MXN',
     trivia:
       '高さ2200mの高地にある大都市。富士山の五合目とほぼ同じ高さに、街がまるごとあります。',
     photo: {
@@ -671,6 +698,7 @@ export const CITIES: City[] = [
     cont: '北アメリカ',
     lang: '英語',
     cur: 'ドル（USD）',
+    curCode: 'USD',
     trivia:
       '映画づくりの中心地ハリウッドがある街。一年をとおして晴れの日が多く、雨の少ないところです。',
     photo: {
@@ -697,6 +725,7 @@ export const CITIES: City[] = [
     cont: '南アメリカ',
     lang: 'ポルトガル語',
     cur: 'レアル（BRL）',
+    curCode: 'BRL',
     trivia:
       '山の上に大きなキリスト像が立ち、白い砂浜が海ぞいに続く街。にぎやかなカーニバルで知られます。',
     yt: '14QUwx-ZRd0',
@@ -716,6 +745,7 @@ export const CITIES: City[] = [
     cont: '南アメリカ',
     lang: 'スペイン語',
     cur: 'ソル（PEN）',
+    curCode: 'PEN',
     /*
      * 原案の「日本のほぼ地球の裏側です」は誤り。東京から見た中心角は 139 度で、
      * 真裏（180 度）ではない。地球の裏側に近いのはリオデジャネイロ（167 度）。
@@ -747,6 +777,7 @@ export const CITIES: City[] = [
     cont: 'オセアニア',
     lang: '英語・フィジー語',
     cur: 'フィジードル（FJD）',
+    curCode: 'FJD',
     trivia:
       '一年じゅう雨が多く、まわりを深い緑につつまれた街。日付変更線のすぐ西にあります。',
     photo: {
@@ -771,6 +802,7 @@ export const CITIES: City[] = [
     cont: 'オセアニア',
     lang: '英語・マオリ語',
     cur: 'NZドル（NZD）',
+    curCode: 'NZD',
     trivia:
       '街のあちこちに火山の丘があり、港にたくさんのヨットがうかぶ「帆の街」です。',
     photo: {
@@ -795,6 +827,7 @@ export const CITIES: City[] = [
     cont: 'オセアニア',
     lang: '英語',
     cur: '豪ドル（AUD）',
+    curCode: 'AUD',
     trivia:
       '貝がらのような屋根のオペラハウスと、大きなアーチの橋が港にならぶ街です。',
     yt: '5uZa3-RMFos',
@@ -815,6 +848,7 @@ export const CITIES: City[] = [
     cont: 'オセアニア',
     lang: '英語',
     cur: 'ドル（USD）',
+    curCode: 'USD',
     trivia:
       '太平洋にうかぶ島にある街。ワイキキの浜と、遠くに見える火山の丘がよく知られています。',
     photo: {

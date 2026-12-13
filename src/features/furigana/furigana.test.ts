@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { CITIES } from '../../data/cities.ts'
+import { describeRate, RATE_NOTE } from '../../lib/currency.ts'
 import { createQuestion } from '../quiz/question.ts'
 import { QUIZ_KINDS } from '../quiz/types.ts'
 import { furiganaWords, splitFurigana, UNLISTED_KANJI } from './furigana.ts'
@@ -181,6 +182,14 @@ describe('画面に出る文字列', () => {
         expect(uncoveredKanji(text), `${city.nameJa}: ${text}`).toEqual([])
       }
     }
+  })
+
+  it('通貨の円換算の文にも読みがある', () => {
+    for (const city of CITIES) {
+      const text = describeRate(city.cur, city.curCode)
+      expect(uncoveredKanji(text), `${city.nameJa}: ${text}`).toEqual([])
+    }
+    expect(uncoveredKanji(RATE_NOTE)).toEqual([])
   })
 
   it('ライブ映像の説明にも読みがある', () => {
