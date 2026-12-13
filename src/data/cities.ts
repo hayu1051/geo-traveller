@@ -52,6 +52,13 @@ export const CITIES: City[] = [
     trivia:
       '街の真ん中をハンガン（漢江）という大きな川が流れています。日本との時差はなく、時計をそのまま使えます。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/North_View_of_Seoul_from_Namsan_Park%2C_Korea.jpg/960px-North_View_of_Seoul_from_Namsan_Park%2C_Korea.jpg',
+      author: 'Ken Eckert',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:North_View_of_Seoul_from_Namsan_Park,_Korea.jpg',
+    },
   },
   {
     id: 'taipei',
@@ -69,6 +76,13 @@ export const CITIES: City[] = [
     cur: '新台湾ドル（TWD）',
     trivia:
       '高さ500mをこえる塔が立つ街。夜になると、道ばたに屋台がならぶ「夜市」がにぎわいます。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taipei_Skyline_2021.jpg/960px-Taipei_Skyline_2021.jpg',
+      author: '毛貓大少爺',
+      license: 'CC BY-SA 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2021.jpg',
+    },
   },
   {
     id: 'manila',
@@ -86,6 +100,13 @@ export const CITIES: City[] = [
     cur: 'ペソ（PHP）',
     trivia:
       'スペインが治めていたころの城壁が今も残る港町。大きな湾に面していて、夕日がきれいなことで知られます。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Manila_as_seen_from_Intramuros.jpg/960px-Manila_as_seen_from_Intramuros.jpg',
+      author: 'Andrew Moore',
+      license: 'CC BY-SA 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/2.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Manila_as_seen_from_Intramuros.jpg',
+    },
   },
   {
     id: 'beijing',
@@ -103,6 +124,13 @@ export const CITIES: City[] = [
     cur: '元（CNY）',
     trivia:
       '昔の皇帝が住んでいた「紫禁城」がある街。北がわの山には万里の長城が通っています。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg/960px-Skyline_of_Beijing_CBD_from_the_southeast_%2820210907094201%29.jpg',
+      author: 'N509FZ',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg',
+    },
   },
   {
     id: 'hongkong',
@@ -120,6 +148,13 @@ export const CITIES: City[] = [
     lang: '広東語・英語',
     cur: '香港ドル（HKD）',
     trivia: '狭い土地に高いビルがぎっしり建つ、人口密度がとても高い都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/960px-Hong_Kong_Island_Skyline_2009.jpg',
+      author: 'WiNG',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg',
+    },
   },
   {
     id: 'jakarta',
@@ -137,6 +172,13 @@ export const CITIES: City[] = [
     cur: 'ルピア（IDR）',
     trivia:
       'ジャワ島にある大都市。地面が少しずつ沈んでいるため、首都をボルネオ島へうつす計画が進んでいます。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Jakarta_Panorama.jpg/960px-Jakarta_Panorama.jpg',
+      author: 'Gunawan Kartapranata',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Jakarta_Panorama.jpg',
+    },
   },
   {
     id: 'singapore',
@@ -153,6 +195,13 @@ export const CITIES: City[] = [
     lang: '英語・中国語ほか',
     cur: 'シンガポールドル（SGD）',
     trivia: '赤道のほぼ真上にある島国。国全体が一つの都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Skyline%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_20.jpg/960px-Skyline%2C_Marina_Bay%2C_Singapur%2C_2023-08-17%2C_DD_20.jpg',
+      author: 'Diego Delso',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Skyline,_Marina_Bay,_Singapur,_2023-08-17,_DD_20.jpg',
+    },
   },
   {
     id: 'kualalumpur',
@@ -169,6 +218,13 @@ export const CITIES: City[] = [
     lang: 'マレー語',
     cur: 'リンギット（MYR）',
     trivia: '高さ450mのペトロナスツインタワーがある都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kuala_Lumpur_Malaysia_Skyline-03.jpg/960px-Kuala_Lumpur_Malaysia_Skyline-03.jpg',
+      author: 'CEphoto, Uwe Aranas',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_Malaysia_Skyline-03.jpg',
+    },
   },
   {
     id: 'bangkok',
@@ -186,6 +242,13 @@ export const CITIES: City[] = [
     cur: 'バーツ（THB）',
     trivia:
       '川と運河が街じゅうに通っていて、船が大切な乗り物です。金色にかがやくお寺がたくさんあります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew%2C_Temple_of_Emerald_Buddha%2C_Bangkok%2C_Thailand.jpg/960px-thumbnail.jpg',
+      author: 'Basile Morin',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg',
+    },
   },
   {
     id: 'delhi',
@@ -203,6 +266,13 @@ export const CITIES: City[] = [
     cur: 'ルピー（INR）',
     trivia:
       '古い城壁の街と、イギリスが計画して新しく作った街が、となりあわせに広がる首都です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Delhi%2C_India%2C_Rajpath_and_India_Gate.jpg/960px-Delhi%2C_India%2C_Rajpath_and_India_Gate.jpg',
+      author: 'Vyacheslav Argenberg',
+      license: 'CC BY 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Delhi,_India,_Rajpath_and_India_Gate.jpg',
+    },
   },
   {
     id: 'male',
@@ -220,6 +290,13 @@ export const CITIES: City[] = [
     cur: 'ルフィヤ（MVR）',
     trivia:
       '小さな島いっぱいに建物がならぶ首都。土地が足りないので、となりに人工の島を作って街を広げました。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Mal%C3%A9_Maldives_%281%29.jpg/960px-Mal%C3%A9_Maldives_%281%29.jpg',
+      author: 'Gzzz',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Mal%C3%A9_Maldives_(1).jpg',
+    },
   },
   {
     id: 'dubai',
@@ -236,6 +313,13 @@ export const CITIES: City[] = [
     lang: 'アラビア語',
     cur: 'ディルハム（AED）',
     trivia: '世界一高いビル、ブルジュ・ハリファがある砂漠の都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg/960px-Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg',
+      author: 'Tim Reckmann from Hamm, Deutschland',
+      license: 'CC BY 2.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/2.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg',
+    },
   },
 
   // ----- ヨーロッパ -----
