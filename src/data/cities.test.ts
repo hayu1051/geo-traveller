@@ -215,8 +215,9 @@ describe('CITIES', () => {
 
     it('URL は https で、出どころは Wikimedia Commons', () => {
       for (const { city, photo } of withPhoto) {
+        // 縮小画像の配信元。Commons の API は thumb. を返し、従来は upload. だった
         expect(photo.src, `${city.nameJa} の画像`).toMatch(
-          /^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\//,
+          /^https:\/\/(thumb|upload)\.wikimedia\.org\/wikipedia\/commons\//,
         )
         expect(photo.sourceUrl, `${city.nameJa} の出典`).toMatch(
           /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/,
@@ -226,9 +227,16 @@ describe('CITIES', () => {
     })
 
     it('画像の幅は標準の 960px', () => {
-      // Wikimedia は決まった幅以外の縮小画像を断ることがある
+      // Wikimedia は決まった幅以外の縮小画像を断ることがある。
+      // ファイル名が長いと 960px-thumbnail.jpg の形になるので、名前は問わない
       for (const { city, photo } of withPhoto) {
         expect(photo.src, city.nameJa).toMatch(/\/960px-[^/]+$/)
+      }
+    })
+
+    it('画像の URL に計測用のパラメータを残さない', () => {
+      for (const { city, photo } of withPhoto) {
+        expect(photo.src, city.nameJa).not.toContain('?')
       }
     })
 
