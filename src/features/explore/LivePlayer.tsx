@@ -2,6 +2,7 @@ import { useState } from 'react'
 import type { City } from '../../data/types.ts'
 import Furi from '../furigana/Furi.tsx'
 import styles from './LivePlayer.module.css'
+import PlacePhoto from './PlacePhoto.tsx'
 
 /*
  * ライブ映像。
@@ -12,12 +13,13 @@ import styles from './LivePlayer.module.css'
  * 「止め忘れ」が起こりうる経路を残さないのが狙い（Issue #9 の注意書き）。
  *
  * 都市を選び直したときも、親が key に都市 id を渡すことで作り直される。
+ *
+ * ライブ映像が無い都市は PlacePhoto が写真を出す（Issue #44）。
  */
 
 const THUMBNAIL_BASE = 'https://i.ytimg.com/vi/'
 const EMBED_BASE = 'https://www.youtube.com/embed/'
 const WATCH_BASE = 'https://www.youtube.com/watch?v='
-const SEARCH_BASE = 'https://www.youtube.com/results?search_query='
 
 type Props = {
   city: City
@@ -26,36 +28,9 @@ type Props = {
 function LivePlayer({ city }: Props) {
   const [playing, setPlaying] = useState(false)
 
+  // 映像が無い都市は写真を出す。写真が無い・読めないときの「準備中です」も向こうが持つ
   if (city.yt === undefined) {
-    const searchUrl =
-      SEARCH_BASE + encodeURIComponent(`${city.nameLocal} live cam 24/7`)
-
-    return (
-      <section className={styles.live}>
-        <div className={styles.header}>
-          <span className={styles.caption}>
-            <Furi>ライブ映像</Furi>
-          </span>
-        </div>
-        <div className={styles.empty}>
-          <div className={styles.emptyTitle}>
-            <Furi>ライブカメラは準備中です</Furi>
-          </div>
-          <div className={styles.emptyText}>
-            <Furi>この都市の配信はこれから選びます。</Furi>
-            <Furi>今は</Furi> YouTube <Furi>で探せます。</Furi>
-          </div>
-          <a
-            className={styles.searchLink}
-            href={searchUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            YouTube<Furi>で探す</Furi> →
-          </a>
-        </div>
-      </section>
-    )
+    return <PlacePhoto city={city} />
   }
 
   /*

@@ -176,6 +176,14 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* 値の下に添える補足。通貨の円換算など */
+.factNote {
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--on-surface-variant);
+}
+
 /* ----- 豆知識 ----- */
 
 .trivia {

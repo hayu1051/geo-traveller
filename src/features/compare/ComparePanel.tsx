@@ -12,6 +12,7 @@ import {
   formatMeridianGap,
   formatPopulation,
 } from '../../lib/format.ts'
+import { describeRate, RATE_NOTE } from '../../lib/currency.ts'
 import { distanceKm, nearestEquivalentAngle } from '../../lib/geo.ts'
 import {
   dayShift,
@@ -220,6 +221,7 @@ function Comparison({ a, b }: { a: City; b: City }) {
     { key: '大陸', a: a.cont, b: b.cont },
     { key: '言語', a: a.lang, b: b.lang },
     { key: '通貨', a: a.cur, b: b.cur },
+    { key: '円にすると', a: describeRate(a.cur, a.curCode), b: describeRate(b.cur, b.curCode) },
   ]
 
   return (
@@ -287,6 +289,9 @@ function Comparison({ a, b }: { a: City; b: City }) {
             </span>
           </div>
         ))}
+        <p className={styles.tableNote}>
+          <Furi>{RATE_NOTE}</Furi>
+        </p>
       </section>
     </>
   )

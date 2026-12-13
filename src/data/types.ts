@@ -9,6 +9,58 @@ export const CONTINENTS = [
 
 export type Continent = (typeof CONTINENTS)[number]
 
+/**
+ * 都市の写真。Wikimedia Commons が配信している画像を埋め込んで表示する。
+ * 画像のコピーはリポジトリに持たない。選んだ理由と差し替え候補は
+ * docs/city-photo-credits.md にある。
+ *
+ * 作者・ライセンス・出典は、画面に必ず出す。CC BY / CC BY-SA の表示義務のため。
+ */
+export type CityPhoto = {
+  /** Wikimedia が縮小して配信している画像の URL。幅は標準の 960px */
+  src: string
+  /** 作者名。Commons のページに書かれているとおりに写す */
+  author: string
+  /** ライセンスの名前。例: CC BY-SA 4.0 */
+  license: string
+  /** ライセンス本文の URL */
+  licenseUrl: string
+  /** Commons の写真のページ。出典としてリンクする */
+  sourceUrl: string
+}
+
+/** アプリが扱う通貨コード。都市を足して新しい通貨が要るときは、ここと換算レート表に足す */
+export type CurrencyCode =
+  | 'JPY'
+  | 'KRW'
+  | 'TWD'
+  | 'PHP'
+  | 'CNY'
+  | 'HKD'
+  | 'IDR'
+  | 'SGD'
+  | 'MYR'
+  | 'THB'
+  | 'INR'
+  | 'MVR'
+  | 'AED'
+  | 'RUB'
+  | 'TRY'
+  | 'EUR'
+  | 'GBP'
+  | 'ISK'
+  | 'KES'
+  | 'EGP'
+  | 'ZAR'
+  | 'NGN'
+  | 'USD'
+  | 'MXN'
+  | 'BRL'
+  | 'PEN'
+  | 'FJD'
+  | 'NZD'
+  | 'AUD'
+
 /*
  * フィールド名はデザイン原案（Geo Traveller.dc.html）の CITIES に合わせている。
  * lng / pop / cont のような短い名前は読みやすさでは不利だが、原案からロジックを
@@ -40,10 +92,17 @@ export type City = {
   cont: Continent
   lang: string
   cur: string
+  /** 通貨コード（ISO 4217）。換算レート表のキー。表示用の cur から切り出さず、別に持つ */
+  curCode: CurrencyCode
   /** 豆知識。探索モードで表示する */
   trivia: string
   /** ライブ映像の YouTube ID。無い都市ではキーごと省略する */
   yt?: string
   /** ライブ映像の説明。yt があるときだけ持つ */
   ytNote?: string
+  /**
+   * 写真。ライブ映像が無い都市だけが持つ（yt と同時には持たない）。
+   * 映像がある都市の表示は変えない。無い都市ではキーごと省略する
+   */
+  photo?: CityPhoto
 }
