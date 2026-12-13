@@ -339,6 +339,13 @@ export const CITIES: City[] = [
     cur: 'ルーブル（RUB）',
     trivia:
       '赤の広場とクレムリンがある街。地下鉄の駅が宮殿のようにかざられていることで有名です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Red_Square_in_Moscow_%28general_view_in_2025%29.jpg/960px-Red_Square_in_Moscow_%28general_view_in_2025%29.jpg',
+      author: 'Юрий Д.К.',
+      license: 'CC BY 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Red_Square_in_Moscow_(general_view_in_2025).jpg',
+    },
   },
   {
     id: 'istanbul',
@@ -355,6 +362,13 @@ export const CITIES: City[] = [
     lang: 'トルコ語',
     cur: 'リラ（TRY）',
     trivia: 'アジアとヨーロッパの両方にまたがる、珍しい都市です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg/960px-Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg',
+      author: 'Moonik',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul,_Turkey_002.jpg',
+    },
   },
   {
     id: 'berlin',
@@ -371,6 +385,13 @@ export const CITIES: City[] = [
     lang: 'ドイツ語',
     cur: 'ユーロ（EUR）',
     trivia: '昔東西に分かれていた街。壁の跡が今も残っています。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Mitte_June_2023_01.jpg/960px-Berlin_Mitte_June_2023_01.jpg',
+      author: 'ArildV',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Berlin_Mitte_June_2023_01.jpg',
+    },
   },
   {
     id: 'rome',
@@ -389,6 +410,13 @@ export const CITIES: City[] = [
     cur: 'ユーロ（EUR）',
     trivia: '街の中に、別の国「バチカン市国」があります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Colosseum_of_Rome_and_Roman_forum.jpg/960px-Colosseum_of_Rome_and_Roman_forum.jpg',
+      author: 'Wilfredo Rodríguez (Wilfredor)',
+      license: 'CC0',
+      licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome_and_Roman_forum.jpg',
+    },
   },
   {
     id: 'paris',
@@ -406,6 +434,13 @@ export const CITIES: City[] = [
     cur: 'ユーロ（EUR）',
     trivia: 'エッフェル塔がある都市。夏は夜10時ごろまで明るいこともあります。',
     // 原案のライブ配信は再生できなかったため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bir-Hakeim_Bridge_and_Eiffel_Tower%2C_Paris.jpg/960px-Bir-Hakeim_Bridge_and_Eiffel_Tower%2C_Paris.jpg',
+      author: 'Ibex73',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bir-Hakeim_Bridge_and_Eiffel_Tower,_Paris.jpg',
+    },
   },
   {
     id: 'london',
@@ -424,6 +459,13 @@ export const CITIES: City[] = [
     trivia:
       '経度0度の線（本初子午線）が通る街。世界の時刻はここを基準に決められています。',
     // ロンドンのライブ配信は権利者が埋め込みを許可していないため、キーごと省く
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Tower_Bridge_from_London_City_Hall_2015.jpg/960px-Tower_Bridge_from_London_City_Hall_2015.jpg',
+      author: 'Colin',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_London_City_Hall_2015.jpg',
+    },
   },
   {
     // 原案に無いため新規作成。実経度と標準時経線のずれを見せるための都市
@@ -442,6 +484,13 @@ export const CITIES: City[] = [
     cur: 'ユーロ（EUR）',
     trivia:
       '国のほぼ真ん中にあり、道路の長さをはかる起点になっている首都。ロンドンより西にあるのに時計は1時間進んでいるので、日の入りがとても遅くなります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Palacio_de_Comunicaciones_-_47.jpg/960px-Palacio_de_Comunicaciones_-_47.jpg',
+      author: 'Carlos Delgado',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Palacio_de_Comunicaciones_-_47.jpg',
+    },
   },
   {
     id: 'reykjavik',
@@ -458,6 +507,13 @@ export const CITIES: City[] = [
     lang: 'アイスランド語',
     cur: 'クローナ（ISK）',
     trivia: '北極に近いので、夏は夜になっても空が明るいままです。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1229_5733.jpg/960px-View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja%2C_20230507_1229_5733.jpg',
+      author: 'Jakub Hałun',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:View_of_Reykjav%C3%ADk_from_Hallgr%C3%ADmskirkja,_20230507_1229_5733.jpg',
+    },
   },
 
   // ----- アフリカ -----
