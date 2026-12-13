@@ -749,6 +749,13 @@ export const CITIES: City[] = [
     cur: 'フィジードル（FJD）',
     trivia:
       '一年じゅう雨が多く、まわりを深い緑につつまれた街。日付変更線のすぐ西にあります。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Gouvernment_Building_Suva_MatthiasSuessen-8442.jpg/960px-Gouvernment_Building_Suva_MatthiasSuessen-8442.jpg',
+      author: 'Matthias Süßen',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Gouvernment_Building_Suva_MatthiasSuessen-8442.jpg',
+    },
   },
   {
     id: 'auckland',
@@ -766,6 +773,13 @@ export const CITIES: City[] = [
     cur: 'NZドル（NZD）',
     trivia:
       '街のあちこちに火山の丘があり、港にたくさんのヨットがうかぶ「帆の街」です。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Auckland_skyline_from_harbor_bridge%2C_20_September_2019.jpg/960px-Auckland_skyline_from_harbor_bridge%2C_20_September_2019.jpg',
+      author: 'Jack189417',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Auckland_skyline_from_harbor_bridge,_20_September_2019.jpg',
+    },
   },
   {
     id: 'sydney',
@@ -803,6 +817,13 @@ export const CITIES: City[] = [
     cur: 'ドル（USD）',
     trivia:
       '太平洋にうかぶ島にある街。ワイキキの浜と、遠くに見える火山の丘がよく知られています。',
+    photo: {
+      src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Waikiki_Beach_%282024%29-L1004709.jpg/960px-Waikiki_Beach_%282024%29-L1004709.jpg',
+      author: 'Frank Schulenburg',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Waikiki_Beach_(2024)-L1004709.jpg',
+    },
   },
 ]
 
